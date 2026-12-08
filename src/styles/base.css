@@ -166,3 +166,52 @@ a:hover {
     padding: 0;
   }
 }
+
+/* Draft notice (src/draft.ts) */
+.draft-banner {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: baseline;
+  gap: 0.35rem 0.75rem;
+  padding: 0.55rem 1rem;
+  background: #3a1d0c;
+  border-bottom: 1px solid var(--accent-border);
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  text-align: center;
+}
+
+.draft-banner strong {
+  color: var(--accent);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.draft-corner {
+  position: fixed;
+  top: 0.9rem;
+  right: 1.25rem;
+  z-index: 50;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent);
+  opacity: 0.45;
+  pointer-events: none;
+}
+
+@media print {
+  .draft-banner {
+    position: static;
+    background: none !important;
+    color: #000 !important;
+    border-bottom: 1px solid #999;
+  }
+}

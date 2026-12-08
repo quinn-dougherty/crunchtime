@@ -1,8 +1,11 @@
 import './styles/base.css';
 import './styles/deck.css';
+import { applyDraftNotice } from './draft';
 import { program, songsBySlug } from './content';
 import { buildSlides, type Slide } from './slides';
 import { escapeHtml, formatDate } from './utils';
+
+applyDraftNotice('corner');
 
 const slides: Slide[] = buildSlides(program, songsBySlug);
 

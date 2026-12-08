@@ -1,8 +1,11 @@
 import './styles/base.css';
 import './styles/program.css';
 import { marked } from 'marked';
+import { applyDraftNotice } from './draft';
 import { program, songsBySlug, speechesBySlug } from './content';
 import { creditSpans, escapeHtml, formatDate } from './utils';
+
+applyDraftNotice();
 
 const headerEl = document.getElementById('program-header');
 const listEl = document.getElementById('program-list');

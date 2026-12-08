@@ -1,8 +1,11 @@
 import './styles/base.css';
 import './styles/songbook.css';
 import type { Section } from './chordpro';
+import { applyDraftNotice } from './draft';
 import { program, songsBySlug, type SongProgramItem } from './content';
 import { creditSpans, escapeHtml, formatDate } from './utils';
+
+applyDraftNotice();
 
 const HIDE_CHORDS_KEY = 'crunchtime:hide-chords';
 

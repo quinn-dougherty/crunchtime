@@ -264,6 +264,15 @@ body.hide-chords .lyric {
   html {
     scroll-padding-top: 1.5rem;
   }
+
+  /* Leave room for the sticky draft banner (src/draft.ts). */
+  .is-draft .songbook-sidebar {
+    top: 2.4rem;
+  }
+
+  html:has(.is-draft) {
+    scroll-padding-top: 4rem;
+  }
 }
 
 @media print {

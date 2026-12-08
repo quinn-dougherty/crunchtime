@@ -23,6 +23,8 @@ export interface Program {
   title: string;
   subtitle: string;
   date: string;
+  /** While true: DRAFT / organizers-only banner on every page, and noindex. */
+  draft?: boolean;
   items: ProgramItem[];
 }
 

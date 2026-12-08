@@ -2,6 +2,7 @@
   "title": "Crunchtime",
   "subtitle": "A microsolstice",
   "date": "2026-12-18",
+  "draft": true,
   "items": [
     { "type": "song", "slug": "we-will-all-go-together", "leader": "" },
     { "type": "speech", "slug": "welcome", "title": "Welcome", "reader": "" },
