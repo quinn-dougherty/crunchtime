@@ -1,14 +1,43 @@
 {title: Such Times}
-{artist: }
-{key: }
-{x_todo: lyrics and chords not yet entered}
+{composer: King Crimson ("Starless", 1974)}
+{lyricist: J.R.R. Tolkien (The Fellowship of the Ring, 1954)}
+{arranger: Quinn Dougherty}
+{key: Gm}
+{tempo: 60}
+{comment: Piano, guitar, violin, singer, audience singalong.}
 
-# Paste lyrics here in ChordPro format. Example:
-#   {start_of_verse}
-#   [G]Chords go in [C]brackets right be[G]fore the syllable
-#   {end_of_verse}
-#   {start_of_chorus}
-#   ...
-#   {end_of_chorus}
-# Blank lines separate stanzas; each stanza becomes one projector slide.
-# Delete the x_todo line above once lyrics are in.
+# ---- Intro -------------------------------------------------------------------
+{comment: Intro (band): (Gm/D Cdim/D) ×2, D — then violin plays the Starless theme over | Gm | Eb | Cm | Dm | Dm | Gm | Gm |}
+
+{comment: Violin theme again, up an octave: | Gm | Eb | Cm | Dm | Dm | Gm | Gm |}
+
+# ---- Verse 1 ---------------------------------------------------------------
+{start_of_verse}
+[Gm]And [Bb]so, [Ab]so do [Ab/Bb]I,
+[D7/F#]And so do [Gm]all
+that is [Bb]not for them [F]to,
+[D/F#]to de[Gm]cide.
+[Bb]See such [D7/F#]times, see such [Cm]times.
+{end_of_verse}
+
+{comment: Turnaround (band): | Cm | Bb | Bb | Adim | Adim | Gm | Gm |}
+
+# ---- Verse 2 ---------------------------------------------------------------
+{start_of_verse}
+[Gm]And [Bb]so, [Ab]so do all [Ab/Bb]who
+[D7/F#]live to see such [Gm]times,
+not for [Bb]them to decide,
+[F]all [D/F#]we [Gm]have
+[Bb]All we [D7/F#]have to de[Gm]cide.
+{end_of_verse}
+
+{comment: Interlude (band): (Gm/D Cdim/D) ×2, D}
+
+# ---- Verse 3: ends on C major -------------------------------------
+{start_of_verse}
+[Gm]And [Bb]so, [Ab]so do [Ab/Bb]I,
+[D7/F#]And so do [Gm]all that is [Bb]not for them [F]to, [D/F#]to de[Gm]cide.
+[Bb]See such [D7/F#]times, see such [C]times.
+{end_of_verse}
+
+{comment: Outro: let the C ring; violin flourishes ad lib, quietly, to the end.}

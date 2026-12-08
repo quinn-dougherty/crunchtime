@@ -1,5 +1,6 @@
 import programJson from '../content/program.json';
 import { parseChordPro, type Song } from './chordpro';
+import { parseSpeech, type Speech } from './speech';
 
 export interface SongProgramItem {
   type: 'song';
@@ -11,7 +12,7 @@ export interface SongProgramItem {
 export interface SpeechProgramItem {
   type: 'speech';
   slug: string;
-  title: string;
+  /** Who reads it at this event (title and author live in the speech file). */
   reader: string;
   tentative?: boolean;
   note?: string;
@@ -54,9 +55,9 @@ export const songsBySlug: Record<string, Song> = Object.fromEntries(
   ]),
 );
 
-export const speechesBySlug: Record<string, string> = Object.fromEntries(
-  Object.entries(rawSpeechModules).map(([path, raw]) => [
-    extractSlug(path, '.md'),
-    raw,
-  ]),
+export const speechesBySlug: Record<string, Speech> = Object.fromEntries(
+  Object.entries(rawSpeechModules).map(([path, raw]) => {
+    const slug = extractSlug(path, '.md');
+    return [slug, parseSpeech(raw, slug)];
+  }),
 );

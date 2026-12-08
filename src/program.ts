@@ -55,12 +55,16 @@ if (listEl) {
         `;
       }
 
+      const speech = speechesBySlug[item.slug];
       const metaParts: string[] = [];
+      if (speech?.author) {
+        metaParts.push(`<span>By ${escapeHtml(speech.author)}</span>`);
+      }
       if (item.reader) {
         metaParts.push(`<span>Read by ${escapeHtml(item.reader)}</span>`);
       }
 
-      const rawMd = speechesBySlug[item.slug] ?? '';
+      const rawMd = speech?.body ?? '';
       const renderedMd = rawMd
         ? marked.parse(rawMd, { async: false })
         : '<p><em>Speech text not yet entered.</em></p>';
@@ -70,7 +74,7 @@ if (listEl) {
           <span class="program-num">${num}</span>
           <div class="program-body">
             <div class="program-heading">
-              <h2 class="program-title">${escapeHtml(item.title)}</h2>
+              <h2 class="program-title">${escapeHtml(speech?.title ?? item.slug)}</h2>
               <span class="program-kind">Reading</span>
               ${tentativeHtml}
             </div>

@@ -53,6 +53,21 @@ Other scripts:
 
 (`"tentative"` is optional.)
 
+## Adding a speech
+
+1. Create `content/speeches/<slug>.md` with YAML frontmatter, then the text in Markdown:
+
+```markdown
+---
+title: Welcome
+author: Jane Doe
+---
+
+This is the tradition known as secular solstice…
+```
+
+2. Add `{ "type": "speech", "slug": "<slug>", "reader": "" }` to `content/program.json`. The file holds what the speech *is* (title, author); `program.json` holds this event's details (`reader`, `tentative`, `note`). On the program page, the author shows as "By …" and the reader as "Read by …".
+
 ## Deck controls (`/deck/`)
 
 - **Next slide:** `ArrowRight`, `ArrowDown`, `PageDown`, `Space`, or click
