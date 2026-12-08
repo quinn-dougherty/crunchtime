@@ -1,0 +1,128 @@
+.program-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--rule);
+}
+
+.program-item {
+  display: grid;
+  grid-template-columns: 2.2rem 1fr;
+  gap: 0.25rem 0.75rem;
+  padding: 1.15rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.program-num {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-faint);
+  padding-top: 0.35rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.program-body {
+  min-width: 0;
+}
+
+.program-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.65rem;
+}
+
+.program-title {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.program-title a {
+  color: var(--text);
+}
+
+.program-title a:hover {
+  color: var(--accent);
+}
+
+.program-kind {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+
+.program-meta {
+  margin: 0.25rem 0 0;
+  font-size: 0.98rem;
+  color: var(--text-muted);
+}
+
+.program-meta span + span::before {
+  content: ' · ';
+  color: var(--text-faint);
+}
+
+.program-note {
+  margin: 0.35rem 0 0;
+  font-size: 0.95rem;
+  font-style: italic;
+  color: var(--text-muted);
+}
+
+.speech-details {
+  margin-top: 0.6rem;
+}
+
+.speech-details summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  cursor: pointer;
+  list-style: none;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  user-select: none;
+}
+
+.speech-details summary::-webkit-details-marker {
+  display: none;
+}
+
+.speech-details summary::before {
+  content: '▸';
+  display: inline-block;
+  transition: transform 0.15s ease;
+}
+
+.speech-details[open] summary::before {
+  transform: rotate(90deg);
+}
+
+.speech-text {
+  margin-top: 0.75rem;
+  padding: 0.85rem 1.1rem;
+  border-left: 2px solid var(--accent-border);
+  background: var(--bg-elevated);
+  color: var(--text);
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
+.speech-text > :first-child {
+  margin-top: 0;
+}
+
+.speech-text > :last-child {
+  margin-bottom: 0;
+}
+
+.speech-text p {
+  margin: 0.65rem 0;
+}

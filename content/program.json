@@ -1,0 +1,22 @@
+{
+  "title": "Crunchtime",
+  "subtitle": "A microsolstice",
+  "date": "2026-12-18",
+  "items": [
+    { "type": "song", "slug": "we-will-all-go-together", "leader": "" },
+    { "type": "speech", "slug": "welcome", "title": "Welcome", "reader": "" },
+    { "type": "song", "slug": "they-may-bury-my-body", "leader": "" },
+    { "type": "speech", "slug": "timelines", "title": "Timelines", "reader": "" },
+    { "type": "song", "slug": "five-years", "leader": "" },
+    { "type": "speech", "slug": "if-you-werent-busy", "title": "What would you do if you weren't busy with #impact?", "reader": "", "note": "Quaker style: 90 seconds of silence, with call-outs welcome." },
+    { "type": "song", "slug": "such-times", "leader": "" },
+    { "type": "song", "slug": "bring-the-light", "leader": "" },
+    { "type": "song", "slug": "hymn-of-breaking-strain", "leader": "", "tentative": true },
+    { "type": "song", "slug": "artesian-water", "leader": "" },
+    { "type": "speech", "slug": "who-shows-up", "title": "Who shows up", "reader": "" },
+    { "type": "song", "slug": "brighter-than-today", "leader": "" },
+    { "type": "speech", "slug": "closing", "title": "Closing", "reader": "", "tentative": true, "note": "Hold on, but what if there's no closing speech?" },
+    { "type": "song", "slug": "lean-on-me", "leader": "" },
+    { "type": "song", "slug": "always-look-on-the-bright-side", "leader": "" }
+  ]
+}

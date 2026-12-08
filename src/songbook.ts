@@ -1,0 +1,202 @@
+import './styles/base.css';
+import './styles/songbook.css';
+import type { Section } from './chordpro';
+import { program, songsBySlug, type SongProgramItem } from './content';
+import { creditSpans, escapeHtml, formatDate } from './utils';
+
+const HIDE_CHORDS_KEY = 'crunchtime:hide-chords';
+
+const headerEl = document.getElementById('songbook-header');
+const tocEl = document.getElementById('songbook-toc');
+const songsEl = document.getElementById('songbook-songs');
+const toggleBtn = document.getElementById('chord-toggle') as HTMLButtonElement | null;
+
+if (headerEl) {
+  headerEl.innerHTML = `
+    <h1>Songbook</h1>
+    <p class="page-subtitle">${escapeHtml(program.title)} — ${escapeHtml(program.subtitle)}</p>
+    <p class="page-date">${escapeHtml(formatDate(program.date))}</p>
+  `;
+}
+
+function applyChordToggle(hideChords: boolean): void {
+  document.body.classList.toggle('hide-chords', hideChords);
+  if (toggleBtn) {
+    toggleBtn.setAttribute('aria-pressed', String(hideChords));
+    toggleBtn.textContent = hideChords ? 'Show chords' : 'Hide chords';
+  }
+}
+
+let hideChords = false;
+try {
+  hideChords = localStorage.getItem(HIDE_CHORDS_KEY) === 'true';
+} catch {
+  hideChords = false;
+}
+applyChordToggle(hideChords);
+
+toggleBtn?.addEventListener('click', () => {
+  hideChords = !hideChords;
+  applyChordToggle(hideChords);
+  try {
+    localStorage.setItem(HIDE_CHORDS_KEY, String(hideChords));
+  } catch {
+    // Ignore storage errors in restricted environments
+  }
+});
+
+type Unit = { chord?: string; text: string };
+
+/**
+ * Regroup chord segments into words, so a chord placed mid-word (`d[G]ying`)
+ * never becomes a line-break opportunity. Each group renders unbreakable;
+ * groups are joined by plain spaces, which are the only places a line wraps.
+ */
+export function wordGroups(segments: { chord?: string; text: string }[]): Unit[][] {
+  const groups: Unit[][] = [[]];
+  const current = () => groups[groups.length - 1];
+  for (const seg of segments) {
+    let chord = seg.chord;
+    for (const part of seg.text.split(/(\s+)/)) {
+      if (part === '') continue;
+      if (/^\s+$/.test(part)) {
+        if (chord) current().push({ chord, text: '' });
+        chord = undefined;
+        if (current().length > 0) groups.push([]);
+      } else {
+        current().push({ chord, text: part });
+        chord = undefined;
+      }
+    }
+    if (chord) current().push({ chord, text: '' });
+  }
+  return groups.filter((g) => g.length > 0);
+}
+
+function renderSection(section: Section): string {
+  if (section.kind === 'comment') {
+    const text = section.lines
+      .map((line) => line.segments.map((s) => s.text).join(''))
+      .join(' ');
+    return `<p class="song-comment">${escapeHtml(text)}</p>`;
+  }
+
+  const label =
+    section.kind === 'chorus'
+      ? '<div class="stanza-label">Chorus</div>'
+      : section.kind === 'bridge'
+        ? '<div class="stanza-label">Bridge</div>'
+        : '';
+
+  const linesHtml = section.lines
+    .map((line) => {
+      const segsHtml = wordGroups(line.segments)
+        .map(
+          (group) =>
+            `<span class="word">${group
+              .map(
+                (u) =>
+                  `<span class="seg"><span class="chord">${u.chord ? escapeHtml(u.chord) : ''}</span><span class="lyric">${escapeHtml(u.text)}</span></span>`,
+              )
+              .join('')}</span>`,
+        )
+        .join(' ');
+      return `<div class="lyric-line">${segsHtml}</div>`;
+    })
+    .join('');
+
+  return `<div class="stanza stanza-${section.kind}">${label}${linesHtml}</div>`;
+}
+
+const songItems = program.items.filter(
+  (item): item is SongProgramItem => item.type === 'song',
+);
+
+if (tocEl) {
+  tocEl.innerHTML = songItems
+    .map((item) => {
+      const song = songsBySlug[item.slug];
+      const title = song?.title || item.slug;
+      const tentative = item.tentative
+        ? '<span class="tentative-badge">(maybe)</span>'
+        : '';
+      const todoTag = song?.todo ? '<span class="toc-todo">· soon</span>' : '';
+      return `<li><a href="#${encodeURIComponent(item.slug)}">${escapeHtml(title)}</a>${tentative}${todoTag}</li>`;
+    })
+    .join('');
+}
+
+if (songsEl) {
+  songsEl.innerHTML = songItems
+    .map((item) => {
+      const song = songsBySlug[item.slug];
+      const title = song?.title || item.slug;
+      const tentative = item.tentative
+        ? '<span class="tentative-badge">(maybe)</span>'
+        : '';
+
+      const metaParts: string[] = [];
+      if (song?.artist) {
+        metaParts.push(`<span>${escapeHtml(song.artist)}</span>`);
+      }
+      if (song) metaParts.push(...creditSpans(song.credits));
+      if (song?.key) {
+        metaParts.push(`<span class="song-key">Key: ${escapeHtml(song.key)}</span>`);
+      }
+      if (item.leader) {
+        metaParts.push(`<span>Led by ${escapeHtml(item.leader)}</span>`);
+      }
+
+      const todoHtml = song?.todo
+        ? '<p class="song-todo">Lyrics coming soon</p>'
+        : '';
+      const sectionsHtml = song ? song.sections.map(renderSection).join('') : '';
+
+      return `
+        <article class="song" id="${escapeHtml(item.slug)}">
+          <header class="song-header">
+            <h2 class="song-title">${escapeHtml(title)}${tentative}</h2>
+            ${metaParts.length > 0 ? `<div class="song-meta">${metaParts.join('')}</div>` : ''}
+            ${todoHtml}
+          </header>
+          ${sectionsHtml}
+        </article>
+      `;
+    })
+    .join('');
+}
+
+// Songs are rendered client-side, after the browser's initial jump-to-anchor,
+// so re-apply the hash once the content exists (and again after webfonts reflow).
+function scrollToHash(): void {
+  const id = decodeURIComponent(location.hash.slice(1));
+  if (id) document.getElementById(id)?.scrollIntoView();
+}
+scrollToHash();
+document.fonts?.ready.then(scrollToHash);
+
+// Highlight the song currently on screen in the index.
+const tocLinks = new Map(
+  Array.from(document.querySelectorAll<HTMLAnchorElement>('.toc-list a')).map((a) => [
+    decodeURIComponent(a.hash.slice(1)),
+    a,
+  ]),
+);
+const visible = new Set<string>();
+const observer = new IntersectionObserver(
+  (entries) => {
+    for (const e of entries) {
+      if (e.isIntersecting) visible.add(e.target.id);
+      else visible.delete(e.target.id);
+    }
+    // The topmost visible song (in document order) is the current one.
+    const current = songItems.find((item) => visible.has(item.slug))?.slug;
+    for (const [slug, a] of tocLinks) {
+      if (slug === current) a.setAttribute('aria-current', 'true');
+      else a.removeAttribute('aria-current');
+    }
+  },
+  // A song counts as "current" while it crosses the upper part of the viewport.
+  { rootMargin: '0px 0px -60% 0px' },
+);
+document.querySelectorAll('article.song').forEach((el) => observer.observe(el));

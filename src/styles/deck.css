@@ -1,0 +1,141 @@
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+  background: #090705;
+}
+
+.deck-viewport {
+  position: relative;
+  width: 100vw;
+  height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(1.5rem, 5vh, 4rem) clamp(1.5rem, 6vw, 5.5rem);
+  cursor: pointer;
+  user-select: none;
+  background:
+    radial-gradient(ellipse 65% 50% at 50% 45%, rgba(229, 154, 60, 0.06), transparent 72%),
+    #090705;
+}
+
+.deck-viewport.is-black,
+body.blackout .deck-viewport {
+  background: #000000;
+}
+
+body.blackout .slide-content,
+body.blackout .deck-progress,
+body.blackout .deck-back {
+  opacity: 0 !important;
+  pointer-events: none;
+}
+
+.slide-content {
+  max-width: 100%;
+  max-height: 100%;
+  text-align: center;
+  color: var(--text);
+}
+
+.slide-event-title h1 {
+  margin: 0;
+  font-size: clamp(3rem, 9vw, 6.5rem);
+  font-weight: 600;
+  line-height: 1.02;
+  letter-spacing: -0.01em;
+}
+
+.slide-event-subtitle {
+  margin: 0.5rem 0 0;
+  font-size: clamp(1.4rem, 3.4vw, 2.5rem);
+  font-style: italic;
+  color: var(--text-muted);
+}
+
+.slide-event-date {
+  margin: 1.25rem 0 0;
+  font-family: var(--font-mono);
+  font-size: clamp(0.85rem, 1.6vw, 1.2rem);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.slide-song-title h2 {
+  margin: 0;
+  font-size: clamp(2.5rem, 7vw, 5.2rem);
+  font-weight: 600;
+  line-height: 1.08;
+}
+
+.slide-song-artist {
+  margin: 0.75rem 0 0;
+  font-size: clamp(1.2rem, 2.8vw, 2.1rem);
+  font-style: italic;
+  color: var(--text-muted);
+}
+
+.slide-lyric {
+  text-align: left;
+  display: inline-block;
+  max-width: 100%;
+}
+
+.slide-section-tag {
+  margin-bottom: 0.45em;
+  font-family: var(--font-mono);
+  font-size: 0.34em;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+  opacity: 0.85;
+}
+
+.slide-lyric-lines {
+  line-height: 1.32;
+}
+
+.slide-lyric-line {
+  margin-bottom: 0.14em;
+}
+
+.slide-lyric-line:last-child {
+  margin-bottom: 0;
+}
+
+.deck-progress {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 0.95rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  opacity: 0.32;
+  pointer-events: none;
+}
+
+.deck-back {
+  position: fixed;
+  top: 0.9rem;
+  left: 1.15rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.deck-viewport:hover .deck-back,
+.deck-back:focus {
+  opacity: 0.5;
+}
+
+.deck-back:hover {
+  opacity: 0.95;
+  color: var(--accent);
+}

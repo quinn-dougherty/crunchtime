@@ -1,0 +1,312 @@
+.songbook-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.chord-toggle {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.45rem 0.9rem;
+  border: 1px solid var(--accent-border);
+  border-radius: 999px;
+  background: var(--bg-elevated);
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.chord-toggle:hover {
+  border-color: var(--accent);
+}
+
+.chord-toggle[aria-pressed='true'] {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.toc {
+  padding: 1.25rem 1.25rem 1.35rem;
+  margin-bottom: 3rem;
+  background: var(--bg-elevated);
+  border: 1px solid var(--rule);
+  border-left: 2px solid var(--accent-border);
+}
+
+.toc-heading {
+  margin: 0 0 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.toc-list {
+  margin: 0;
+  padding-left: 1.35rem;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.toc-list li {
+  color: var(--text-faint);
+  font-size: 1.05rem;
+}
+
+.toc-list a {
+  color: var(--text);
+}
+
+.toc-list a:hover {
+  color: var(--accent);
+}
+
+.toc-todo {
+  margin-left: 0.45rem;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: var(--text-faint);
+}
+
+.song {
+  padding-top: 2.25rem;
+  margin-top: 2.25rem;
+  border-top: 1px solid var(--rule);
+}
+
+.song:first-child {
+  padding-top: 0;
+  margin-top: 0;
+  border-top: none;
+}
+
+.song-header {
+  margin-bottom: 1.35rem;
+}
+
+.song-title {
+  margin: 0;
+  font-size: clamp(1.7rem, 4.5vw, 2.25rem);
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.song-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.9rem;
+  margin-top: 0.35rem;
+  font-size: 1rem;
+  color: var(--text-muted);
+}
+
+.song-key {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+  align-self: center;
+}
+
+.song-todo {
+  margin: 0.5rem 0 0;
+  font-style: italic;
+  color: var(--text-faint);
+}
+
+.song-comment {
+  margin: 0 0 1.25rem;
+  font-size: 0.98rem;
+  font-style: italic;
+  color: var(--text-muted);
+}
+
+.stanza {
+  margin: 0 0 1.5rem;
+}
+
+.stanza:last-child {
+  margin-bottom: 0;
+}
+
+.stanza-chorus {
+  padding-left: 1rem;
+  border-left: 2px solid var(--accent);
+}
+
+.stanza-bridge {
+  padding-left: 1rem;
+  border-left: 1px solid var(--rule);
+}
+
+.stanza-label {
+  margin-bottom: 0.35rem;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.stanza-bridge .stanza-label {
+  color: var(--text-muted);
+}
+
+.lyric-line {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-size: 1.2rem;
+  line-height: 1.35;
+}
+
+.word {
+  display: inline-block;
+  white-space: nowrap;
+  vertical-align: bottom;
+}
+
+.seg {
+  display: inline-block;
+  vertical-align: bottom;
+}
+
+.chord {
+  display: block;
+  min-height: 1.15em;
+  padding-right: 0.4ch;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: 0.02em;
+  color: var(--accent);
+  white-space: pre;
+}
+
+.lyric {
+  display: block;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  line-height: 1.4;
+}
+
+body.hide-chords .chord {
+  display: none;
+}
+
+body.hide-chords .lyric-line {
+  margin-bottom: 0.1rem;
+}
+
+body.hide-chords .lyric {
+  line-height: 1.55;
+}
+
+/* Current song in the index (set by scroll tracking in songbook.ts). */
+.toc-list a[aria-current='true'] {
+  color: var(--accent);
+}
+
+/* Wide screens: the index becomes a persistent left sidebar. */
+@media (min-width: 1100px) {
+  :root {
+    --sidebar-width: 17rem;
+  }
+
+  .page-shell {
+    margin-left: max(calc(var(--sidebar-width) + 3rem), calc(50vw - var(--measure) / 2));
+  }
+
+  .songbook-sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: var(--sidebar-width);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 2rem 1.25rem 2rem 1.5rem;
+    background: var(--bg-elevated);
+    border-right: 1px solid var(--rule);
+  }
+
+  .songbook-sidebar .toc {
+    padding: 0;
+    margin: 0;
+    background: none;
+    border: none;
+  }
+
+  .songbook-sidebar .toc-list li {
+    font-size: 1rem;
+  }
+
+  .songbook-sidebar .toc-list a {
+    color: var(--text-muted);
+  }
+
+  .songbook-sidebar .toc-list a:hover,
+  .songbook-sidebar .toc-list a[aria-current='true'] {
+    color: var(--accent);
+  }
+
+  html {
+    scroll-padding-top: 1.5rem;
+  }
+}
+
+@media print {
+  .songbook-controls,
+  .toc,
+  .tentative-badge {
+    display: none !important;
+  }
+
+  .song-todo {
+    color: #666666 !important;
+  }
+
+  .song {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    border-top: 1px solid #cccccc;
+    padding-top: 1.25rem;
+    margin-top: 1.25rem;
+  }
+
+  .stanza {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .song-header {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .stanza-chorus {
+    border-left-color: #222222;
+  }
+
+  .stanza-label,
+  .song-key,
+  .chord {
+    color: #333333 !important;
+  }
+
+  .song-meta,
+  .song-comment {
+    color: #555555 !important;
+  }
+}

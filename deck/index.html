@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Crunchtime — Lyrics Deck</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="deck-viewport" id="deck-viewport" role="region" aria-label="Lyrics deck">
+      <a class="deck-back" id="deck-back" href="../program/">Program</a>
+      <div class="slide-content" id="slide-content"></div>
+      <div class="deck-progress" id="deck-progress" aria-live="polite"></div>
+    </div>
+    <script type="module" src="/src/deck.ts"></script>
+  </body>
+</html>

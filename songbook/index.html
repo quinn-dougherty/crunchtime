@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Crunchtime — Songbook</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <main class="page-shell">
+      <nav class="site-nav" aria-label="Site navigation">
+        <a class="site-nav-brand" href="../program/">Crunchtime</a>
+        <div class="site-nav-links">
+          <a href="../program/">Program</a>
+          <a href="../songbook/" aria-current="page">Songbook</a>
+          <a href="../deck/">Deck</a>
+        </div>
+      </nav>
+
+      <header class="page-header" id="songbook-header"></header>
+
+      <aside class="songbook-sidebar no-print">
+        <div class="songbook-controls no-print">
+          <button
+            type="button"
+            class="chord-toggle"
+            id="chord-toggle"
+            aria-pressed="false"
+          >
+            Hide chords
+          </button>
+        </div>
+
+        <nav class="toc no-print" aria-label="Song index">
+          <h2 class="toc-heading">Songs in Program Order</h2>
+          <ol class="toc-list" id="songbook-toc"></ol>
+        </nav>
+      </aside>
+
+      <div id="songbook-songs"></div>
+    </main>
+    <script type="module" src="/src/songbook.ts"></script>
+  </body>
+</html>
