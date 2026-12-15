@@ -14,6 +14,7 @@
     { "type": "speech", "slug": "if-you-werent-busy", "reader": "", "note": "Quaker style: 100 seconds of silence, with call-outs welcome." },
     { "type": "song", "slug": "such-times", "leader": "Quinn", "band": { "violin": "Viv" } },
     { "type": "song", "slug": "come-on-up-to-the-house", "leader": "Viv" },
+    { "type": "song", "slug": "hymn-of-breaking-strain", "leader": "Sammy" },
     { "type": "song", "slug": "bring-the-light", "leader": "August", "band": { "piano": "Debra" } },
     { "type": "speech", "slug": "after-bring-the-light", "reader": "" },
     { "type": "song", "slug": "artesian-water", "leader": "", "band": { "piano": "Debra" } },

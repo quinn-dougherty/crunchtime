@@ -241,6 +241,11 @@
   line-height: 1.4;
 }
 
+/* Keep a chord with no lyric under it level with the rest of the chord row. */
+.lyric:empty::before {
+  content: '\200b';
+}
+
 body.hide-chords .chord {
   display: none;
 }
