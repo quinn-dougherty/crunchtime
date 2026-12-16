@@ -18,7 +18,7 @@
     { "type": "song", "slug": "bring-the-light", "leader": "August", "band": { "piano": "" } },
     { "type": "speech", "slug": "after-bring-the-light", "reader": "" },
     { "type": "song", "slug": "artesian-water", "leader": "", "band": { "piano": "" } },
-    { "type": "song", "slug": "brighter-than-today", "leader": "", "band": { "piano": "August" } },
+    { "type": "song", "slug": "brighter-than-today", "leader": "Ashley", "band": { "piano": "" } },
     { "type": "speech", "slug": "closing", "reader": "", "print": false },
     { "type": "song", "slug": "lean-on-me", "leader": "Sammy", "band": { "piano": "August" } }
   ]
