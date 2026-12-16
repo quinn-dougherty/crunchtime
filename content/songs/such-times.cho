@@ -7,27 +7,29 @@
 {comment: Piano, guitar, violin, singer, audience singalong.}
 
 # ---- Intro -------------------------------------------------------------------
-{comment: Intro (band): (Gm/D Cdim/D) ×2, D — then violin plays the Starless theme over | Gm | Eb | Cm | Dm | Dm | Gm | Gm |}
+{comment: Intro (band): (Gm/D Cdim/D) ×2, D — then violin plays the Starless theme over | Gm | Eb Cm | Dm | Gm | Eb Cm | Dm | Gm |}
 
-{comment: Violin theme again, up an octave: | Gm | Eb | Cm | Dm | Dm | Gm | Gm |}
+{comment: Intro figure again (band): (Gm/D Cdim/D) ×2, D}
+
+{comment: Violin theme again, up an octave: | Gm | Eb Cm | Dm | Gm | Eb Cm | Dm | Gm |}
 
 # ---- Verse 1 ---------------------------------------------------------------
 {start_of_verse}
 [Gm]And [Bb]so, [Ab]so do [Ab/Bb]I,
 [D7/F#]And so do [Gm]all
-that is [Bb]not for them [F]to,
+that [F/A]is [Bb]not for them [F]to,
 [D/F#]to de[Gm]cide.
 [Bb]See such [D7/F#]times, see such [Cm]times.
 {end_of_verse}
 
-{comment: Turnaround (band): | Cm | Bb | Bb | Adim | Adim | Gm | Gm |}
+{comment: Turnaround (band): | Cm | Bb | Adim | Gm |}
 
 # ---- Verse 2 ---------------------------------------------------------------
 {start_of_verse}
-[Gm]And [Bb]so, [Ab]so do all [Ab/Bb]who
+[Gm]And [Bb]so, [Ab]so do [Ab/Bb]all who
 [D7/F#]live to see such [Gm]times,
-not for [Bb]them to decide,
-[F]all [D/F#]we [Gm]have
+not [F/A]for [Bb]them to de[F]cide,
+[D/F#]all we [Gm]have
 [Bb]All we [D7/F#]have to de[Gm]cide.
 {end_of_verse}
 
@@ -37,9 +39,9 @@ not for [Bb]them to decide,
 {start_of_verse}
 [Gm]To [Bb]de-, [Ab]to de[Ab/Bb]cide is
 [D7/F#]what do with [Gm]time
-that is [Bb]giv-, giv-en [F]us,
+that [F/A]is [Bb]giv-, giv-en [F]us,
 [D/F#]giv-en [Gm]us,
 [Bb]To de[D7/F#]cide, to de[C]cide.
 {end_of_verse}
 
-{comment: Outro (violin): the Starless theme up an octave, picking up under the held C — | Eb | Cm | Dm | Dm | Gm | Gm |, slowing (rit. e rubato) over the last two bars.}
+{comment: Outro (violin): the Starless theme up an octave, picking up under the held C — | Eb Cm | Dm | Gm | Eb Cm | Dm | Gm |, slowing (rit. e rubato) over the last two bars.}
