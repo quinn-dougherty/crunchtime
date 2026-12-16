@@ -66,7 +66,8 @@
   if paras.len() == 0 { none } else { paras.first().replace(regex("[*_]"), "") }
 }
 
-#let items = prog.items.enumerate().map(((i, item)) => {
+// `"print": false` keeps an item on the website but out of the printed program
+#let items = prog.items.filter(it => it.at("print", default: true)).enumerate().map(((i, item)) => {
   let base = (n: i + 1, kind: item.type, tentative: item.at("tentative", default: false),
               note: item.at("note", default: none))
   if item.type == "song" {
@@ -391,7 +392,8 @@
   }))
 })
 
-#let half = calc.ceil(items.len() / 2)
+// the right page also holds the dancers, so the left takes the extra item
+#let half = calc.ceil((items.len() + 1) / 2)
 
 #let inside-left = inside(fold: "right", heading: [The evening], entries: items.slice(0, half))
 #let inside-right = inside(fold: "left", entries: items.slice(half), footer: {

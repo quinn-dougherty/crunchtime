@@ -11,6 +11,8 @@ export interface SongProgramItem {
   tentative?: boolean;
   /** Players for this song, by instrument; merged over the program's `band`. */
   band?: Band;
+  /** `false` leaves it out of the printed program (it stays on the website). */
+  print?: boolean;
 }
 
 export interface SpeechProgramItem {
@@ -20,6 +22,8 @@ export interface SpeechProgramItem {
   reader: string;
   tentative?: boolean;
   note?: string;
+  /** `false` leaves it out of the printed program (it stays on the website). */
+  print?: boolean;
 }
 
 export type ProgramItem = SongProgramItem | SpeechProgramItem;
