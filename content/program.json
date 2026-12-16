@@ -18,7 +18,6 @@
     { "type": "song", "slug": "bring-the-light", "leader": "August", "band": { "piano": "" } },
     { "type": "speech", "slug": "after-bring-the-light", "reader": "" },
     { "type": "song", "slug": "artesian-water", "leader": "", "band": { "piano": "" } },
-    { "type": "speech", "slug": "who-shows-up", "reader": "" },
     { "type": "song", "slug": "brighter-than-today", "leader": "", "band": { "piano": "August" } },
     { "type": "speech", "slug": "closing", "reader": "", "tentative": true, "note": "Hold on, but what if there's no closing speech?" },
     { "type": "song", "slug": "lean-on-me", "leader": "Sammy", "band": { "piano": "August" } }
