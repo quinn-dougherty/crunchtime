@@ -152,12 +152,6 @@ that are not on this page, so a piano player would be
 encouraged to ad lib them with their right hand.</words>
         </direction-type>
       </direction>
-      <note>
-        <rest />
-        <duration>24</duration>
-        <voice>1</voice>
-        <type>half</type>
-      </note>
       <harmony print-frame="no">
         <root>
           <root-step>G</root-step>
@@ -168,13 +162,21 @@ encouraged to ad lib them with their right hand.</words>
         </bass>
       </harmony>
       <note>
-        <rest />
-        <duration>24</duration>
+        <rest measure="yes" />
+        <duration>48</duration>
         <voice>1</voice>
-        <type>half</type>
       </note>
     </measure>
     <measure number="2">
+      <harmony print-frame="no">
+        <root>
+          <root-step>C</root-step>
+        </root>
+        <kind text="dim">diminished</kind>
+        <bass>
+          <bass-step>D</bass-step>
+        </bass>
+      </harmony>
       <note>
         <rest measure="yes" />
         <duration>48</duration>
@@ -184,9 +186,9 @@ encouraged to ad lib them with their right hand.</words>
     <measure number="3">
       <harmony print-frame="no">
         <root>
-          <root-step>C</root-step>
+          <root-step>G</root-step>
         </root>
-        <kind text="dim">diminished</kind>
+        <kind text="m">minor</kind>
         <bass>
           <bass-step>D</bass-step>
         </bass>
@@ -200,22 +202,6 @@ encouraged to ad lib them with their right hand.</words>
     <measure number="4">
       <harmony print-frame="no">
         <root>
-          <root-step>G</root-step>
-        </root>
-        <kind text="m">minor</kind>
-        <bass>
-          <bass-step>D</bass-step>
-        </bass>
-      </harmony>
-      <note>
-        <rest measure="yes" />
-        <duration>48</duration>
-        <voice>1</voice>
-      </note>
-    </measure>
-    <measure number="5">
-      <harmony print-frame="no">
-        <root>
           <root-step>C</root-step>
         </root>
         <kind text="dim">diminished</kind>
@@ -242,7 +228,7 @@ encouraged to ad lib them with their right hand.</words>
         <type>half</type>
       </note>
     </measure>
-    <measure number="6">
+    <measure number="5">
       <harmony print-frame="no">
         <root>
           <root-step>G</root-step>
@@ -255,7 +241,7 @@ encouraged to ad lib them with their right hand.</words>
         <voice>1</voice>
       </note>
     </measure>
-    <measure number="7">
+    <measure number="6">
       <harmony print-frame="no">
         <root>
           <root-step>E</root-step>
@@ -282,10 +268,23 @@ encouraged to ad lib them with their right hand.</words>
         <type>half</type>
       </note>
     </measure>
-    <measure number="8">
+    <measure number="7">
       <harmony print-frame="no">
         <root>
           <root-step>D</root-step>
+        </root>
+        <kind text="m">minor</kind>
+      </harmony>
+      <note>
+        <rest measure="yes" />
+        <duration>48</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <measure number="8">
+      <harmony print-frame="no">
+        <root>
+          <root-step>G</root-step>
         </root>
         <kind text="m">minor</kind>
       </harmony>
@@ -298,19 +297,6 @@ encouraged to ad lib them with their right hand.</words>
     <measure number="9">
       <harmony print-frame="no">
         <root>
-          <root-step>G</root-step>
-        </root>
-        <kind text="m">minor</kind>
-      </harmony>
-      <note>
-        <rest measure="yes" />
-        <duration>48</duration>
-        <voice>1</voice>
-      </note>
-    </measure>
-    <measure number="10">
-      <harmony print-frame="no">
-        <root>
           <root-step>E</root-step>
           <root-alter>-1</root-alter>
         </root>
@@ -335,10 +321,23 @@ encouraged to ad lib them with their right hand.</words>
         <type>half</type>
       </note>
     </measure>
-    <measure number="11">
+    <measure number="10">
       <harmony print-frame="no">
         <root>
           <root-step>D</root-step>
+        </root>
+        <kind text="m">minor</kind>
+      </harmony>
+      <note>
+        <rest measure="yes" />
+        <duration>48</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <measure number="11">
+      <harmony print-frame="no">
+        <root>
+          <root-step>G</root-step>
         </root>
         <kind text="m">minor</kind>
       </harmony>
@@ -354,19 +353,6 @@ encouraged to ad lib them with their right hand.</words>
           <root-step>G</root-step>
         </root>
         <kind text="m">minor</kind>
-      </harmony>
-      <note>
-        <rest measure="yes" />
-        <duration>48</duration>
-        <voice>1</voice>
-      </note>
-    </measure>
-    <measure number="13">
-      <harmony print-frame="no">
-        <root>
-          <root-step>G</root-step>
-        </root>
-        <kind text="m">minor</kind>
         <bass>
           <bass-step>D</bass-step>
         </bass>
@@ -377,7 +363,7 @@ encouraged to ad lib them with their right hand.</words>
         <voice>1</voice>
       </note>
     </measure>
-    <measure number="14">
+    <measure number="13">
       <harmony print-frame="no">
         <root>
           <root-step>C</root-step>
@@ -393,7 +379,7 @@ encouraged to ad lib them with their right hand.</words>
         <voice>1</voice>
       </note>
     </measure>
-    <measure number="15">
+    <measure number="14">
       <harmony print-frame="no">
         <root>
           <root-step>G</root-step>
@@ -409,7 +395,7 @@ encouraged to ad lib them with their right hand.</words>
         <voice>1</voice>
       </note>
     </measure>
-    <measure number="16">
+    <measure number="15">
       <harmony print-frame="no">
         <root>
           <root-step>C</root-step>
@@ -438,7 +424,7 @@ encouraged to ad lib them with their right hand.</words>
         <type>half</type>
       </note>
     </measure>
-    <measure number="17">
+    <measure number="16">
       <harmony print-frame="no">
         <root>
           <root-step>G</root-step>
@@ -451,7 +437,7 @@ encouraged to ad lib them with their right hand.</words>
         <voice>1</voice>
       </note>
     </measure>
-    <measure number="18">
+    <measure number="17">
       <harmony print-frame="no">
         <root>
           <root-step>E</root-step>
@@ -478,10 +464,23 @@ encouraged to ad lib them with their right hand.</words>
         <type>half</type>
       </note>
     </measure>
-    <measure number="19">
+    <measure number="18">
       <harmony print-frame="no">
         <root>
           <root-step>D</root-step>
+        </root>
+        <kind text="m">minor</kind>
+      </harmony>
+      <note>
+        <rest measure="yes" />
+        <duration>48</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <measure number="19">
+      <harmony print-frame="no">
+        <root>
+          <root-step>G</root-step>
         </root>
         <kind text="m">minor</kind>
       </harmony>
@@ -494,19 +493,6 @@ encouraged to ad lib them with their right hand.</words>
     <measure number="20">
       <harmony print-frame="no">
         <root>
-          <root-step>G</root-step>
-        </root>
-        <kind text="m">minor</kind>
-      </harmony>
-      <note>
-        <rest measure="yes" />
-        <duration>48</duration>
-        <voice>1</voice>
-      </note>
-    </measure>
-    <measure number="21">
-      <harmony print-frame="no">
-        <root>
           <root-step>E</root-step>
           <root-alter>-1</root-alter>
         </root>
@@ -531,7 +517,7 @@ encouraged to ad lib them with their right hand.</words>
         <type>half</type>
       </note>
     </measure>
-    <measure number="22">
+    <measure number="21">
       <harmony print-frame="no">
         <root>
           <root-step>D</root-step>
@@ -544,7 +530,7 @@ encouraged to ad lib them with their right hand.</words>
         <voice>1</voice>
       </note>
     </measure>
-    <measure number="23">
+    <measure number="22">
       <harmony print-frame="no">
         <root>
           <root-step>G</root-step>
@@ -557,7 +543,7 @@ encouraged to ad lib them with their right hand.</words>
         <voice>1</voice>
       </note>
     </measure>
-    <measure number="24">
+    <measure number="23">
       <harmony print-frame="no">
         <root>
           <root-step>G</root-step>
@@ -606,7 +592,7 @@ encouraged to ad lib them with their right hand.</words>
         <type>quarter</type>
       </note>
     </measure>
-    <measure number="25">
+    <measure number="24">
       <harmony print-frame="no">
         <root>
           <root-step>A</root-step>
@@ -676,7 +662,7 @@ encouraged to ad lib them with their right hand.</words>
         <type>quarter</type>
       </note>
     </measure>
-    <measure number="26">
+    <measure number="25">
       <harmony print-frame="no">
         <root>
           <root-step>D</root-step>
@@ -731,7 +717,7 @@ encouraged to ad lib them with their right hand.</words>
         </lyric>
       </note>
     </measure>
-    <measure number="27">
+    <measure number="26">
       <harmony print-frame="no">
         <root>
           <root-step>G</root-step>
@@ -798,7 +784,7 @@ encouraged to ad lib them with their right hand.</words>
         </lyric>
       </note>
     </measure>
-    <measure number="28">
+    <measure number="27">
       <harmony print-frame="no">
         <root>
           <root-step>B</root-step>
@@ -855,7 +841,7 @@ encouraged to ad lib them with their right hand.</words>
         </lyric>
       </note>
     </measure>
-    <measure number="29">
+    <measure number="28">
       <harmony print-frame="no">
         <root>
           <root-step>F</root-step>
@@ -921,7 +907,7 @@ encouraged to ad lib them with their right hand.</words>
         </lyric>
       </note>
     </measure>
-    <measure number="30">
+    <measure number="29">
       <harmony print-frame="no">
         <root>
           <root-step>G</root-step>
@@ -979,7 +965,7 @@ encouraged to ad lib them with their right hand.</words>
         </notations>
       </note>
     </measure>
-    <measure number="31">
+    <measure number="30">
       <attributes>
         <time>
           <beats>2</beats>
@@ -1067,7 +1053,7 @@ encouraged to ad lib them with their right hand.</words>
         </lyric>
       </note>
     </measure>
-    <measure number="32">
+    <measure number="31">
       <attributes>
         <time>
           <beats>4</beats>
@@ -1127,7 +1113,7 @@ encouraged to ad lib them with their right hand.</words>
         </lyric>
       </note>
     </measure>
-    <measure number="33">
+    <measure number="32">
       <harmony print-frame="no">
         <root>
           <root-step>C</root-step>
@@ -1148,7 +1134,7 @@ encouraged to ad lib them with their right hand.</words>
         </lyric>
       </note>
     </measure>
-    <measure number="34">
+    <measure number="33">
       <harmony print-frame="no">
         <root>
           <root-step>B</root-step>
@@ -1162,7 +1148,7 @@ encouraged to ad lib them with their right hand.</words>
         <voice>1</voice>
       </note>
     </measure>
-    <measure number="35">
+    <measure number="34">
       <harmony print-frame="no">
         <root>
           <root-step>D</root-step>
@@ -1175,7 +1161,7 @@ encouraged to ad lib them with their right hand.</words>
         <voice>1</voice>
       </note>
     </measure>
-    <measure number="36">
+    <measure number="35">
       <harmony print-frame="no">
         <root>
           <root-step>G</root-step>
@@ -1201,7 +1187,7 @@ encouraged to ad lib them with their right hand.</words>
         <type>half</type>
       </note>
     </measure>
-    <measure number="37">
+    <measure number="36">
       <harmony print-frame="no">
         <root>
           <root-step>G</root-step>
@@ -1250,7 +1236,7 @@ encouraged to ad lib them with their right hand.</words>
         <type>quarter</type>
       </note>
     </measure>
-    <measure number="38">
+    <measure number="37">
       <harmony print-frame="no">
         <root>
           <root-step>A</root-step>
@@ -1328,7 +1314,7 @@ encouraged to ad lib them with their right hand.</words>
         </lyric>
       </note>
     </measure>
-    <measure number="39">
+    <measure number="38">
       <harmony print-frame="no">
         <root>
           <root-step>D</root-step>
@@ -1397,7 +1383,7 @@ encouraged to ad lib them with their right hand.</words>
         </lyric>
       </note>
     </measure>
-    <measure number="40">
+    <measure number="39">
       <harmony print-frame="no">
         <root>
           <root-step>G</root-step>
@@ -1464,7 +1450,7 @@ encouraged to ad lib them with their right hand.</words>
         </lyric>
       </note>
     </measure>
-    <measure number="41">
+    <measure number="40">
       <harmony print-frame="no">
         <root>
           <root-step>B</root-step>
@@ -1521,7 +1507,7 @@ encouraged to ad lib them with their right hand.</words>
         </lyric>
       </note>
     </measure>
-    <measure number="42">
+    <measure number="41">
       <harmony print-frame="no">
         <root>
           <root-step>F</root-step>
@@ -1587,7 +1573,7 @@ encouraged to ad lib them with their right hand.</words>
         </lyric>
       </note>
     </measure>
-    <measure number="43">
+    <measure number="42">
       <harmony print-frame="no">
         <root>
           <root-step>G</root-step>
@@ -1645,7 +1631,7 @@ encouraged to ad lib them with their right hand.</words>
         </notations>
       </note>
     </measure>
-    <measure number="44">
+    <measure number="43">
       <attributes>
         <time>
           <beats>2</beats>
@@ -1733,7 +1719,7 @@ encouraged to ad lib them with their right hand.</words>
         </lyric>
       </note>
     </measure>
-    <measure number="45">
+    <measure number="44">
       <attributes>
         <time>
           <beats>4</beats>
@@ -1793,7 +1779,7 @@ encouraged to ad lib them with their right hand.</words>
         </lyric>
       </note>
     </measure>
-    <measure number="46">
+    <measure number="45">
       <harmony print-frame="no">
         <root>
           <root-step>G</root-step>
@@ -1821,7 +1807,7 @@ encouraged to ad lib them with their right hand.</words>
         <type>half</type>
       </note>
     </measure>
-    <measure number="47">
+    <measure number="46">
       <harmony print-frame="no">
         <root>
           <root-step>G</root-step>
@@ -1837,7 +1823,7 @@ encouraged to ad lib them with their right hand.</words>
         <voice>1</voice>
       </note>
     </measure>
-    <measure number="48">
+    <measure number="47">
       <harmony print-frame="no">
         <root>
           <root-step>C</root-step>
@@ -1853,7 +1839,7 @@ encouraged to ad lib them with their right hand.</words>
         <voice>1</voice>
       </note>
     </measure>
-    <measure number="49">
+    <measure number="48">
       <harmony print-frame="no">
         <root>
           <root-step>G</root-step>
@@ -1869,7 +1855,7 @@ encouraged to ad lib them with their right hand.</words>
         <voice>1</voice>
       </note>
     </measure>
-    <measure number="50">
+    <measure number="49">
       <harmony print-frame="no">
         <root>
           <root-step>C</root-step>
@@ -1898,7 +1884,7 @@ encouraged to ad lib them with their right hand.</words>
         <type>half</type>
       </note>
     </measure>
-    <measure number="51">
+    <measure number="50">
       <harmony print-frame="no">
         <root>
           <root-step>G</root-step>
@@ -1947,7 +1933,7 @@ encouraged to ad lib them with their right hand.</words>
         <type>quarter</type>
       </note>
     </measure>
-    <measure number="52">
+    <measure number="51">
       <harmony print-frame="no">
         <root>
           <root-step>A</root-step>
@@ -2024,7 +2010,7 @@ encouraged to ad lib them with their right hand.</words>
         </lyric>
       </note>
     </measure>
-    <measure number="53">
+    <measure number="52">
       <harmony print-frame="no">
         <root>
           <root-step>D</root-step>
@@ -2079,7 +2065,7 @@ encouraged to ad lib them with their right hand.</words>
         </lyric>
       </note>
     </measure>
-    <measure number="54">
+    <measure number="53">
       <harmony print-frame="no">
         <root>
           <root-step>G</root-step>
@@ -2146,7 +2132,7 @@ encouraged to ad lib them with their right hand.</words>
         </lyric>
       </note>
     </measure>
-    <measure number="55">
+    <measure number="54">
       <harmony print-frame="no">
         <root>
           <root-step>B</root-step>
@@ -2203,7 +2189,7 @@ encouraged to ad lib them with their right hand.</words>
         </lyric>
       </note>
     </measure>
-    <measure number="56">
+    <measure number="55">
       <harmony print-frame="no">
         <root>
           <root-step>F</root-step>
@@ -2269,7 +2255,7 @@ encouraged to ad lib them with their right hand.</words>
         </lyric>
       </note>
     </measure>
-    <measure number="57">
+    <measure number="56">
       <harmony print-frame="no">
         <root>
           <root-step>G</root-step>
@@ -2330,7 +2316,7 @@ encouraged to ad lib them with their right hand.</words>
         </notations>
       </note>
     </measure>
-    <measure number="58">
+    <measure number="57">
       <attributes>
         <time>
           <beats>2</beats>
@@ -2419,7 +2405,7 @@ encouraged to ad lib them with their right hand.</words>
         </lyric>
       </note>
     </measure>
-    <measure number="59">
+    <measure number="58">
       <attributes>
         <time>
           <beats>4</beats>
@@ -2479,7 +2465,7 @@ encouraged to ad lib them with their right hand.</words>
         </lyric>
       </note>
     </measure>
-    <measure number="60">
+    <measure number="59">
       <harmony print-frame="no">
         <root>
           <root-step>C</root-step>
@@ -2500,7 +2486,7 @@ encouraged to ad lib them with their right hand.</words>
         </lyric>
       </note>
     </measure>
-    <measure number="61">
+    <measure number="60">
       <harmony print-frame="no">
         <root>
           <root-step>E</root-step>
@@ -2527,7 +2513,7 @@ encouraged to ad lib them with their right hand.</words>
         <type>half</type>
       </note>
     </measure>
-    <measure number="62">
+    <measure number="61">
       <harmony print-frame="no">
         <root>
           <root-step>D</root-step>
@@ -2540,7 +2526,7 @@ encouraged to ad lib them with their right hand.</words>
         <voice>1</voice>
       </note>
     </measure>
-    <measure number="63">
+    <measure number="62">
       <harmony print-frame="no">
         <root>
           <root-step>G</root-step>
@@ -2553,7 +2539,7 @@ encouraged to ad lib them with their right hand.</words>
         <voice>1</voice>
       </note>
     </measure>
-    <measure number="64">
+    <measure number="63">
       <harmony print-frame="no">
         <root>
           <root-step>E</root-step>
@@ -2580,7 +2566,7 @@ encouraged to ad lib them with their right hand.</words>
         <type>half</type>
       </note>
     </measure>
-    <measure number="65">
+    <measure number="64">
       <direction placement="above">
         <direction-type>
           <words font-style="italic">rit. e rubato – flourish to close</words>
@@ -2598,7 +2584,7 @@ encouraged to ad lib them with their right hand.</words>
         <voice>1</voice>
       </note>
     </measure>
-    <measure number="66">
+    <measure number="65">
       <harmony print-frame="no">
         <root>
           <root-step>G</root-step>
@@ -2634,7 +2620,7 @@ encouraged to ad lib them with their right hand.</words>
           <line>2</line>
         </clef>
       </attributes>
-      <note default-x="165.84" default-y="-472.6">
+      <note default-x="53.06" default-y="-472.6">
         <rest measure="yes" />
         <duration>48</duration>
         <voice>1</voice>
@@ -2655,20 +2641,13 @@ encouraged to ad lib them with their right hand.</words>
       </note>
     </measure>
     <measure number="4">
-      <note default-x="53.06" default-y="-472.6">
-        <rest measure="yes" />
-        <duration>48</duration>
-        <voice>1</voice>
-      </note>
-    </measure>
-    <measure number="5">
       <note default-x="70.59" default-y="-472.6">
         <rest measure="yes" />
         <duration>48</duration>
         <voice>1</voice>
       </note>
     </measure>
-    <measure number="6">
+    <measure number="5">
       <note default-x="13.96" default-y="-482.6">
         <rest />
         <duration>24</duration>
@@ -2702,7 +2681,7 @@ encouraged to ad lib them with their right hand.</words>
         <beam number="1">end</beam>
       </note>
     </measure>
-    <measure number="7">
+    <measure number="6">
       <note>
         <pitch>
           <step>B</step>
@@ -2805,7 +2784,7 @@ encouraged to ad lib them with their right hand.</words>
         </notations>
       </note>
     </measure>
-    <measure number="8">
+    <measure number="7">
       <note>
         <pitch>
           <step>D</step>
@@ -2866,7 +2845,7 @@ encouraged to ad lib them with their right hand.</words>
         </notations>
       </note>
     </measure>
-    <measure number="9">
+    <measure number="8">
       <note>
         <pitch>
           <step>A</step>
@@ -2927,7 +2906,7 @@ encouraged to ad lib them with their right hand.</words>
         </notations>
       </note>
     </measure>
-    <measure number="10">
+    <measure number="9">
       <note>
         <pitch>
           <step>B</step>
@@ -3030,7 +3009,7 @@ encouraged to ad lib them with their right hand.</words>
         </notations>
       </note>
     </measure>
-    <measure number="11">
+    <measure number="10">
       <note>
         <pitch>
           <step>D</step>
@@ -3091,7 +3070,7 @@ encouraged to ad lib them with their right hand.</words>
         </notations>
       </note>
     </measure>
-    <measure number="12">
+    <measure number="11">
       <note>
         <pitch>
           <step>A</step>
@@ -3130,6 +3109,13 @@ encouraged to ad lib them with their right hand.</words>
         </notations>
       </note>
     </measure>
+    <measure number="12">
+      <note>
+        <rest measure="yes" />
+        <duration>48</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
     <measure number="13">
       <note>
         <rest measure="yes" />
@@ -3152,13 +3138,6 @@ encouraged to ad lib them with their right hand.</words>
       </note>
     </measure>
     <measure number="16">
-      <note>
-        <rest measure="yes" />
-        <duration>48</duration>
-        <voice>1</voice>
-      </note>
-    </measure>
-    <measure number="17">
       <note default-x="90.1" default-y="-521.13">
         <rest />
         <duration>24</duration>
@@ -3192,7 +3171,7 @@ encouraged to ad lib them with their right hand.</words>
         <beam number="1">end</beam>
       </note>
     </measure>
-    <measure number="18">
+    <measure number="17">
       <note>
         <pitch>
           <step>B</step>
@@ -3295,7 +3274,7 @@ encouraged to ad lib them with their right hand.</words>
         </notations>
       </note>
     </measure>
-    <measure number="19">
+    <measure number="18">
       <note>
         <pitch>
           <step>D</step>
@@ -3356,7 +3335,7 @@ encouraged to ad lib them with their right hand.</words>
         </notations>
       </note>
     </measure>
-    <measure number="20">
+    <measure number="19">
       <note>
         <pitch>
           <step>A</step>
@@ -3417,7 +3396,7 @@ encouraged to ad lib them with their right hand.</words>
         </notations>
       </note>
     </measure>
-    <measure number="21">
+    <measure number="20">
       <note>
         <pitch>
           <step>B</step>
@@ -3520,7 +3499,7 @@ encouraged to ad lib them with their right hand.</words>
         </notations>
       </note>
     </measure>
-    <measure number="22">
+    <measure number="21">
       <note>
         <pitch>
           <step>D</step>
@@ -3581,7 +3560,7 @@ encouraged to ad lib them with their right hand.</words>
         </notations>
       </note>
     </measure>
-    <measure number="23">
+    <measure number="22">
       <note>
         <pitch>
           <step>A</step>
@@ -3620,56 +3599,56 @@ encouraged to ad lib them with their right hand.</words>
         </notations>
       </note>
     </measure>
-    <measure number="24">
+    <measure number="23">
       <note default-x="70.63" default-y="-511.13">
         <rest measure="yes" />
         <duration>48</duration>
         <voice>1</voice>
       </note>
     </measure>
-    <measure number="25">
+    <measure number="24">
       <note default-x="82.78" default-y="-511.13">
         <rest measure="yes" />
         <duration>48</duration>
         <voice>1</voice>
       </note>
     </measure>
-    <measure number="26">
+    <measure number="25">
       <note default-x="145.48" default-y="-511.13">
         <rest measure="yes" />
         <duration>48</duration>
         <voice>1</voice>
       </note>
     </measure>
-    <measure number="27">
+    <measure number="26">
       <note default-x="83.13" default-y="-511.13">
         <rest measure="yes" />
         <duration>48</duration>
         <voice>1</voice>
       </note>
     </measure>
-    <measure number="28">
+    <measure number="27">
       <note default-x="98.91" default-y="-511.13">
         <rest measure="yes" />
         <duration>48</duration>
         <voice>1</voice>
       </note>
     </measure>
-    <measure number="29">
+    <measure number="28">
       <note default-x="83.13" default-y="-511.13">
         <rest measure="yes" />
         <duration>48</duration>
         <voice>1</voice>
       </note>
     </measure>
-    <measure number="30">
+    <measure number="29">
       <note default-x="73.22" default-y="-511.13">
         <rest measure="yes" />
         <duration>48</duration>
         <voice>1</voice>
       </note>
     </measure>
-    <measure number="31">
+    <measure number="30">
       <attributes>
         <time>
           <beats>2</beats>
@@ -3682,7 +3661,7 @@ encouraged to ad lib them with their right hand.</words>
         <voice>1</voice>
       </note>
     </measure>
-    <measure number="32">
+    <measure number="31">
       <attributes>
         <time>
           <beats>4</beats>
@@ -3690,6 +3669,13 @@ encouraged to ad lib them with their right hand.</words>
         </time>
       </attributes>
       <note default-x="111.18" default-y="-515.95">
+        <rest measure="yes" />
+        <duration>48</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <measure number="32">
+      <note>
         <rest measure="yes" />
         <duration>48</duration>
         <voice>1</voice>
@@ -3717,16 +3703,9 @@ encouraged to ad lib them with their right hand.</words>
       </note>
     </measure>
     <measure number="36">
-      <note>
-        <rest measure="yes" />
-        <duration>48</duration>
-        <voice>1</voice>
-      </note>
-    </measure>
-    <measure number="37">
       <direction placement="above">
         <direction-type>
-          <words default-y="0.36" relative-y="10">optional ad lib till 45</words>
+          <words default-y="0.36" relative-y="10">optional ad lib till 44</words>
         </direction-type>
       </direction>
       <direction placement="below">
@@ -3768,7 +3747,7 @@ encouraged to ad lib them with their right hand.</words>
         <stem>up</stem>
       </note>
     </measure>
-    <measure number="38">
+    <measure number="37">
       <note default-x="17.12" default-y="-533.11">
         <pitch>
           <step>F</step>
@@ -3813,7 +3792,7 @@ encouraged to ad lib them with their right hand.</words>
         <stem>up</stem>
       </note>
     </measure>
-    <measure number="39">
+    <measure number="38">
       <note default-x="18.76" default-y="-543.11">
         <pitch>
           <step>D</step>
@@ -3849,7 +3828,7 @@ encouraged to ad lib them with their right hand.</words>
         <stem>up</stem>
       </note>
     </measure>
-    <measure number="40">
+    <measure number="39">
       <note default-x="13" default-y="-523.11">
         <pitch>
           <step>A</step>
@@ -3889,7 +3868,7 @@ encouraged to ad lib them with their right hand.</words>
         <type>quarter</type>
       </note>
     </measure>
-    <measure number="41">
+    <measure number="40">
       <note default-x="90.1" default-y="-515.71">
         <pitch>
           <step>D</step>
@@ -3966,7 +3945,7 @@ encouraged to ad lib them with their right hand.</words>
         <beam number="1">end</beam>
       </note>
     </measure>
-    <measure number="42">
+    <measure number="41">
       <note default-x="13" default-y="-505.71">
         <pitch>
           <step>F</step>
@@ -4019,7 +3998,7 @@ encouraged to ad lib them with their right hand.</words>
         <stem>down</stem>
       </note>
     </measure>
-    <measure number="43">
+    <measure number="42">
       <note default-x="13" default-y="-500.71">
         <pitch>
           <step>G</step>
@@ -4030,7 +4009,7 @@ encouraged to ad lib them with their right hand.</words>
         <type>whole</type>
       </note>
     </measure>
-    <measure number="44">
+    <measure number="43">
       <attributes>
         <time>
           <beats>2</beats>
@@ -4090,7 +4069,7 @@ encouraged to ad lib them with their right hand.</words>
         </notations>
       </note>
     </measure>
-    <measure number="45">
+    <measure number="44">
       <attributes>
         <time>
           <beats>4</beats>
@@ -4109,6 +4088,13 @@ encouraged to ad lib them with their right hand.</words>
         <notations>
           <tied type="stop" />
         </notations>
+      </note>
+    </measure>
+    <measure number="45">
+      <note>
+        <rest measure="yes" />
+        <duration>48</duration>
+        <voice>1</voice>
       </note>
     </measure>
     <measure number="46">
@@ -4147,16 +4133,9 @@ encouraged to ad lib them with their right hand.</words>
       </note>
     </measure>
     <measure number="51">
-      <note>
-        <rest measure="yes" />
-        <duration>48</duration>
-        <voice>1</voice>
-      </note>
-    </measure>
-    <measure number="52">
       <direction placement="above">
         <direction-type>
-          <words relative-x="-19.36" relative-y="9.11">optional flourish, ad lib quietly till 60</words>
+          <words relative-x="-19.36" relative-y="9.11">optional flourish, ad lib quietly till 59</words>
         </direction-type>
       </direction>
       <direction placement="below">
@@ -4172,42 +4151,42 @@ encouraged to ad lib them with their right hand.</words>
         <voice>1</voice>
       </note>
     </measure>
-    <measure number="53">
+    <measure number="52">
       <note default-x="76.04" default-y="-508.26">
         <rest measure="yes" />
         <duration>48</duration>
         <voice>1</voice>
       </note>
     </measure>
-    <measure number="54">
+    <measure number="53">
       <note default-x="83.61" default-y="-508.26">
         <rest measure="yes" />
         <duration>48</duration>
         <voice>1</voice>
       </note>
     </measure>
-    <measure number="55">
+    <measure number="54">
       <note default-x="99.31" default-y="-508.26">
         <rest measure="yes" />
         <duration>48</duration>
         <voice>1</voice>
       </note>
     </measure>
-    <measure number="56">
+    <measure number="55">
       <note default-x="83.61" default-y="-508.26">
         <rest measure="yes" />
         <duration>48</duration>
         <voice>1</voice>
       </note>
     </measure>
-    <measure number="57">
+    <measure number="56">
       <note default-x="178.32" default-y="-515.71">
         <rest measure="yes" />
         <duration>48</duration>
         <voice>1</voice>
       </note>
     </measure>
-    <measure number="58">
+    <measure number="57">
       <attributes>
         <time>
           <beats>2</beats>
@@ -4220,7 +4199,7 @@ encouraged to ad lib them with their right hand.</words>
         <voice>1</voice>
       </note>
     </measure>
-    <measure number="59">
+    <measure number="58">
       <attributes>
         <time>
           <beats>4</beats>
@@ -4233,7 +4212,7 @@ encouraged to ad lib them with their right hand.</words>
         <voice>1</voice>
       </note>
     </measure>
-    <measure number="60">
+    <measure number="59">
       <note default-x="90.1" default-y="-521.13">
         <rest />
         <duration>24</duration>
@@ -4274,7 +4253,7 @@ encouraged to ad lib them with their right hand.</words>
         <beam number="1">end</beam>
       </note>
     </measure>
-    <measure number="61">
+    <measure number="60">
       <note>
         <pitch>
           <step>B</step>
@@ -4377,7 +4356,7 @@ encouraged to ad lib them with their right hand.</words>
         </notations>
       </note>
     </measure>
-    <measure number="62">
+    <measure number="61">
       <note>
         <pitch>
           <step>D</step>
@@ -4438,7 +4417,7 @@ encouraged to ad lib them with their right hand.</words>
         </notations>
       </note>
     </measure>
-    <measure number="63">
+    <measure number="62">
       <note>
         <pitch>
           <step>A</step>
@@ -4499,7 +4478,7 @@ encouraged to ad lib them with their right hand.</words>
         </notations>
       </note>
     </measure>
-    <measure number="64">
+    <measure number="63">
       <note>
         <pitch>
           <step>B</step>
@@ -4602,7 +4581,7 @@ encouraged to ad lib them with their right hand.</words>
         </notations>
       </note>
     </measure>
-    <measure number="65">
+    <measure number="64">
       <direction placement="above">
         <direction-type>
           <words font-style="italic">rit. e rubato – flourish to close</words>
@@ -4668,7 +4647,7 @@ encouraged to ad lib them with their right hand.</words>
         </notations>
       </note>
     </measure>
-    <measure number="66">
+    <measure number="65">
       <note>
         <pitch>
           <step>A</step>
