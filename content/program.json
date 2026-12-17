@@ -13,7 +13,7 @@
     { "type": "speech", "slug": "if-you-werent-busy", "reader": "", "note": "Quaker style: 100 seconds of silence, with call-outs welcome." },
     { "type": "song", "slug": "such-times", "leader": "Quinn", "band": { "violin": "Viv" } },
     { "type": "song", "slug": "come-on-up-to-the-house", "leader": "Viv" },
-    { "type": "speech", "slug": "after-bring-the-light", "reader": "" },
+    { "type": "speech", "slug": "winter-cabins", "reader": "" },
     { "type": "song", "slug": "hymn-of-breaking-strain", "leader": "Sammy", "band": { "piano": "" } },
     { "type": "song", "slug": "bring-the-light", "leader": "August", "band": { "piano": "" } },
     { "type": "song", "slug": "artesian-water", "leader": "Quinn", "band": { "piano": "" } },
