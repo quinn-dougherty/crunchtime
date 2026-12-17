@@ -69,9 +69,7 @@ if (listEl) {
       }
 
       const rawMd = speech?.body ?? '';
-      const renderedMd = rawMd
-        ? marked.parse(rawMd, { async: false })
-        : '<p><em>Speech text not yet entered.</em></p>';
+      const renderedMd = rawMd ? marked.parse(rawMd, { async: false }) : '';
 
       return `
         <li class="program-item">
