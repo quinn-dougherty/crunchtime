@@ -386,14 +386,14 @@
     v(8pt)
     for (i, it) in entries.enumerate() {
       entry(it)
-      v(11pt)
+      v(7pt)
     }
     if footer != none { place(bottom, footer) }
   }))
 })
 
-// the right page also holds the dancers, so the left takes the extra item
-#let half = calc.ceil((items.len() + 1) / 2)
+// an odd item goes on the left, since the right page also holds the dancers
+#let half = calc.ceil(items.len() / 2)
 
 #let inside-left = inside(fold: "right", heading: [The evening], entries: items.slice(0, half))
 #let inside-right = inside(fold: "left", entries: items.slice(half), footer: {
