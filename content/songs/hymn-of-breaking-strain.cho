@@ -1,68 +1,69 @@
 {title: Hymn to Breaking Strain}
 {composer: Leslie Fish}
 {lyricist: Rudyard Kipling (adapted)}
-{key: Am}
-# Chords from the Secular Solstice chart, "version B" (except verse 1 ends on Am, by ear; the chart has F):
+{key: Em}
+# Chords from the Secular Solstice chart, "version B", transposed down a 4th (Am to Em).
+# Verse 1 ends on Em, by ear; the chart has C (F before transposing):
 # https://secularsolstice.github.io/songs/Hymn_to_the_Breaking_Strain/gen/Hymn_to_the_Breaking_Strain-chord-chart.html
 {comment: Adapted from Rudyard Kipling's poem "Hymn of Breaking Strain" (1935).}
 
 {start_of_verse}
-The [Am]careful text-books measure – let [Am/G]all who build beware!
-The [D9/F#]load, the shock, the pressure ma[F]terial can bear:
-So, [Am]when the buckled girder lets [G]down the grinding span
-The [D]blame of loss, or murder, is [E]laid upon the [Am]man
-[Am/G] [F]Not on the [G]Steel – the [Am]Man!
+The [Em]careful text-books measure – let [Em/D]all who build beware!
+The [A9/C#]load, the shock, the pressure ma[C]terial can bear:
+So, [Em]when the buckled girder lets [D]down the grinding span
+The [A]blame of loss, or murder, is [B]laid upon the [Em]man
+[Em/D] [C]Not on the [D]Steel – the [Em]Man!
 {end_of_verse}
 
-{comment: Interlude: | Am | G | D |}
+{comment: Interlude: | Em | D | A |}
 
 {start_of_verse}
-But, [Am]in our daily [Am/G]dealing with [D9/F#]stone and steel, we [F]find
-The [Am]Gods have no such [G]feeling of [D]justice toward man[F]kind
-To [Am]no set gauge they [Am/G]make us, for [D9/F#]no laid course pre[F]pare
-In [Am]time they over[G]take us with [D]loads we cannot [F]bear:
-[Am] [G] [F]Too merci[G]less to [Am]bear
+But, [Em]in our daily [Em/D]dealing with [A9/C#]stone and steel, we [C]find
+The [Em]Gods have no such [D]feeling of [A]justice toward man[C]kind
+To [Em]no set gauge they [Em/D]make us, for [A9/C#]no laid course pre[C]pare
+In [Em]time they over[D]take us with [A]loads we cannot [C]bear:
+[Em] [D] [C]Too merci[D]less to [Em]bear
 {end_of_verse}
 
-{comment: Interlude: | Am | G | D |}
+{comment: Interlude: | Em | D | A |}
 
 {start_of_verse}
-The [Am]prudent text-books [Am/G]give it in [D9/F#]tables at the [F]end
-The [Am]stress that shears a [G]rivet, or [D]makes a tie-bar [F]bend
-What [Am]traffic wrecks ma[Am/G]cadam – what [D9/F#]concrete should en[F]dure
-But [Am]we, poor Sons of [G]Adam, have [D]no such litera[F]ture
-[Am] [G] [F]To warn us [G]or make [Am]sure!
+The [Em]prudent text-books [Em/D]give it in [A9/C#]tables at the [C]end
+The [Em]stress that shears a [D]rivet, or [A]makes a tie-bar [C]bend
+What [Em]traffic wrecks ma[Em/D]cadam – what [A9/C#]concrete should en[C]dure
+But [Em]we, poor Sons of [D]Adam, have [A]no such litera[C]ture
+[Em] [D] [C]To warn us [D]or make [Em]sure!
 {end_of_verse}
 
-{comment: Interlude: | Am | G | D |}
+{comment: Interlude: | Em | D | A |}
 
 {start_of_verse}
-We [Am]hold all Earth to [Am/G]plunder – all [D9/F#]Time and Space as [F]well
-Too [Am]wonder-stale to [G]wonder at [D]each new mira[F]cle
-Till [Am]in the mid-il[Am/G]lusion of [D9/F#]Godhood 'neath our [F]hand
-Falls [Am]multiple con[G]fusion on [D]all we did or [F]planned
-[Am] [G] [F]The mighty [G]works we [Am]planned
+We [Em]hold all Earth to [Em/D]plunder – all [A9/C#]Time and Space as [C]well
+Too [Em]wonder-stale to [D]wonder at [A]each new mira[C]cle
+Till [Em]in the mid-il[Em/D]lusion of [A9/C#]Godhood 'neath our [C]hand
+Falls [Em]multiple con[D]fusion on [A]all we did or [C]planned
+[Em] [D] [C]The mighty [D]works we [Em]planned
 {end_of_verse}
 
-{comment: Interlude: | Am | G | D |}
+{comment: Interlude: | Em | D | A |}
 
 {start_of_verse}
-We [Am]only in Cre[Am/G]ation – how much [D9/F#]luckier the bridge and [F]rail!
-A[Am]bide the twin dam[G]nation: to [D]fail and know we [F]fail
-Yet [Am]we – by which sole [Am/G]token we [D9/F#]know we once were [F]Gods
-Take [Am]shame in being [G]broken, how[D]ever great the [F]odds
-[Am] [G] [F]The Burden [G]or the [Am]Odds
+We [Em]only in Cre[Em/D]ation – how much [A9/C#]luckier the bridge and [C]rail!
+A[Em]bide the twin dam[D]nation: to [A]fail and know we [C]fail
+Yet [Em]we – by which sole [Em/D]token we [A9/C#]know we once were [C]Gods
+Take [Em]shame in being [D]broken, how[A]ever great the [C]odds
+[Em] [D] [C]The Burden [D]or the [Em]Odds
 {end_of_verse}
 
-{comment: Interlude: | Am | G | D |}
+{comment: Interlude: | Em | D | A |}
 
 {start_of_verse}
-Oh, [Am]veiled and secret [Am/G]Power, whose [D9/F#]paths we seek in [F]vain
-Be [Am]with us in our [G]hour of [D]overthrow and [F]pain
-That [Am]we – by which sure [Am/G]token we [D9/F#]know Thy ways are [F]true
-In [Am]spite of being [G]broken, or be[D]cause of being [F]broken
-[Am] [G] [F]Rise up and [G]build a[Am]new
-[Am] [G] [F]Stand up and [G]build a[Am]new!
+Oh, [Em]veiled and secret [Em/D]Power, whose [A9/C#]paths we seek in [C]vain
+Be [Em]with us in our [D]hour of [A]overthrow and [C]pain
+That [Em]we – by which sure [Em/D]token we [A9/C#]know Thy ways are [C]true
+In [Em]spite of being [D]broken, or be[A]cause of being [C]broken
+[Em] [D] [C]Rise up and [D]build a[Em]new
+[Em] [D] [C]Stand up and [D]build a[Em]new!
 {end_of_verse}
 
-{comment: Outro: Am | Am/G | D9/F# | F | Am }
+{comment: Outro: Em | Em/D | A9/C# | C | Em }
