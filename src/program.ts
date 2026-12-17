@@ -84,10 +84,14 @@ if (listEl) {
             </div>
             ${metaParts.length > 0 ? `<p class="program-meta">${metaParts.join('')}</p>` : ''}
             ${item.note ? `<p class="program-note">${escapeHtml(item.note)}</p>` : ''}
-            <details class="speech-details">
+            ${
+              renderedMd
+                ? `<details class="speech-details">
               <summary>Read text</summary>
               <div class="speech-text">${renderedMd}</div>
-            </details>
+            </details>`
+                : ''
+            }
           </div>
         </li>
       `;

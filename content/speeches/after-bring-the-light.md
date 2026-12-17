@@ -1,8 +1,4 @@
 ---
-title: TODO
-author:
+title: On Winter Cabins
+author: Sammy Cottrell
 ---
-
-*TODO: speech text.*
-
-I think a good spot for Sammy's thematic material 
