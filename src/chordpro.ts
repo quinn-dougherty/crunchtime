@@ -18,6 +18,8 @@ export interface Song {
   title: string;
   artist: string;
   key: string;
+  /** Fret of the capo; the chords in the file are the shapes played above it. */
+  capo?: number;
   todo?: string;
   /** Credits in file order: composer, lyricist, arranger, copyright, {meta: ...}, {x_...}. */
   credits: Credit[];
@@ -78,6 +80,7 @@ export function parseChordPro(source: string): Song {
   let title = '';
   let artist = '';
   let key = '';
+  let capo = 0;
   let todo: string | undefined;
   const credits: Credit[] = [];
   const addCredit = (name: string, value: string) => {
@@ -126,6 +129,9 @@ export function parseChordPro(source: string): Song {
           break;
         case 'key':
           key = value;
+          break;
+        case 'capo':
+          capo = Number.parseInt(value, 10) || 0;
           break;
         case 'x_todo':
           todo = value || 'lyrics not entered yet';
@@ -206,6 +212,7 @@ export function parseChordPro(source: string): Song {
     title,
     artist,
     key,
+    ...(capo > 0 ? { capo } : {}),
     ...(todo !== undefined ? { todo } : {}),
     credits,
     sections,

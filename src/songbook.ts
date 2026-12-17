@@ -1,9 +1,10 @@
 import './styles/base.css';
 import './styles/songbook.css';
-import type { Section } from './chordpro';
+import type { Section, Song } from './chordpro';
 import { applyDraftNotice } from './draft';
 import { program, scoresBySlug, songsBySlug, type SongProgramItem } from './content';
 import type { Score } from './scores';
+import { transposeChord } from './transpose';
 import { commentHtml, creditSpans, escapeHtml, formatBand, formatDate, songBand } from './utils';
 
 applyDraftNotice();
@@ -133,6 +134,16 @@ function renderScores(slug: string, scores: Score[] | undefined): string {
   return `<div class="song-scores no-print"><span class="song-scores-label">Sheet music</span><ul>${items}</ul></div>`;
 }
 
+/** For a song with a capo: switch between the shapes played and the chords that sound. */
+function renderCapoSwitch(song: Song | undefined): string {
+  if (!song?.capo) return '';
+  const actual = transposeChord(song.key, song.capo, song.key);
+  return `<div class="capo-switch no-print" role="group" aria-label="Chords shown">
+    <button type="button" data-chords="shapes">Capo ${song.capo}: ${escapeHtml(song.key)} shapes</button>
+    <button type="button" data-chords="actual">Actual key: ${escapeHtml(actual)}</button>
+  </div>`;
+}
+
 const songItems = program.items.filter(
   (item): item is SongProgramItem => item.type === 'song',
 );
@@ -166,7 +177,7 @@ if (songsEl) {
       }
       if (song) metaParts.push(...creditSpans(song.credits));
       if (song?.key) {
-        metaParts.push(`<span class="song-key">Key: ${escapeHtml(song.key)}</span>`);
+        metaParts.push(`<span class="song-key">Key: <span class="key-name">${escapeHtml(song.key)}</span></span>`);
       }
       if (item.leader) {
         metaParts.push(`<span>Led by ${escapeHtml(item.leader)}</span>`);
@@ -186,6 +197,7 @@ if (songsEl) {
           <header class="song-header">
             <h2 class="song-title">${escapeHtml(title)}${tentative}</h2>
             ${metaParts.length > 0 ? `<div class="song-meta">${metaParts.join('')}</div>` : ''}
+            ${renderCapoSwitch(song)}
             ${renderScores(item.slug, scoresBySlug[item.slug])}
             ${todoHtml}
           </header>
@@ -195,6 +207,46 @@ if (songsEl) {
     })
     .join('');
 }
+
+// Capo songs: show the shapes as written, or the actual (sounding) chords.
+// One choice for the whole songbook, remembered between visits.
+const ACTUAL_KEY_KEY = 'crunchtime:actual-key';
+
+function applyCapoView(actual: boolean): void {
+  for (const item of songItems) {
+    const song = songsBySlug[item.slug];
+    const article = document.getElementById(item.slug);
+    if (!song?.capo || !article) continue;
+    const { capo, key } = song;
+    article.querySelectorAll<HTMLElement>('.chord, .comment-chord, .key-name').forEach((el) => {
+      el.dataset.shape ??= el.textContent ?? '';
+      el.textContent = actual ? transposeChord(el.dataset.shape, capo, key) : el.dataset.shape;
+    });
+    article.querySelectorAll<HTMLElement>('.capo-switch button').forEach((button) => {
+      button.setAttribute('aria-pressed', String((button.dataset.chords === 'actual') === actual));
+    });
+  }
+}
+
+let showActualKey = false;
+try {
+  showActualKey = localStorage.getItem(ACTUAL_KEY_KEY) === 'true';
+} catch {
+  // Storage unavailable: start with the shapes
+}
+applyCapoView(showActualKey);
+
+songsEl?.addEventListener('click', (event) => {
+  const button = (event.target as Element).closest<HTMLElement>('.capo-switch button');
+  if (!button) return;
+  const actual = button.dataset.chords === 'actual';
+  applyCapoView(actual);
+  try {
+    localStorage.setItem(ACTUAL_KEY_KEY, String(actual));
+  } catch {
+    // Ignore storage errors in restricted environments
+  }
+});
 
 // Keep --draft-h / --nav-h in sync with the sticky banner and nav heights
 // (the banner wraps to several lines on phones), so the sticky nav, the

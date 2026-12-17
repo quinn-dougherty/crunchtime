@@ -119,6 +119,42 @@
   align-self: center;
 }
 
+.capo-switch {
+  display: inline-flex;
+  margin-top: 0.7rem;
+  border: 1px solid var(--accent-border);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.capo-switch button {
+  appearance: none;
+  padding: 0.45rem 0.9rem;
+  border: 0;
+  background: var(--bg-elevated);
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+}
+
+.capo-switch button:hover {
+  color: var(--text);
+}
+
+.capo-switch button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+  border-radius: 999px;
+}
+
+.capo-switch button[aria-pressed='true'] {
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 600;
+}
+
 .song-scores {
   display: flex;
   flex-wrap: wrap;

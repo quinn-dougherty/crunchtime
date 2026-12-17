@@ -42,6 +42,7 @@ Other scripts:
 ```
 
 - Short directives `{sov}`/`{eov}`, `{soc}`/`{eoc}`, `{sob}`/`{eob}`, `{c: ...}`, `{t: ...}` also work.
+- Playing with a capo? Write the shapes you play, set `{key: ...}` to the key of those shapes, and add `{capo: 4}`. The songbook then offers a switch between the shapes and the actual key.
 - Blank lines separate stanzas (each stanza becomes one projector slide).
 - For placeholders before lyrics are ready, add `{x_todo: lyrics and chords not yet entered}`. Remove that line once lyrics are entered.
 

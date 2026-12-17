@@ -58,6 +58,11 @@ Second line
     ]);
   });
 
+  it('parses the capo, and omits it when there is none', () => {
+    expect(parseChordPro('{title: A}\n{key: Am}\n{capo: 4}').capo).toBe(4);
+    expect(parseChordPro('{title: A}\n{key: Am}').capo).toBeUndefined();
+  });
+
   it('parses x_todo directive', () => {
     const src = `
 {title: Artesian Water}
