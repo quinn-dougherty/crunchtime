@@ -3,7 +3,6 @@
   "subtitle": "A microsolstice",
   "date": "2026-12-18",
   "location": "Birdhouse",
-  "draft": true,
   "band": { "guitar": "Quinn", "piano": "Mauricio" },
   "items": [
     { "type": "song", "slug": "always-look-on-the-bright-side", "leader": "Viv" },
