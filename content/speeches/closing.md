@@ -15,4 +15,4 @@ Willsen and Sammy on venue ops
 
 Alice page-turner
 
-Enjoy the reception. Willsen and Sammy are kicking everyone out at XYZ
+Enjoy the reception.
