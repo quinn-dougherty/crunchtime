@@ -7,7 +7,8 @@ import { parseSpeech, type Speech } from './speech';
 export interface SongProgramItem {
   type: 'song';
   slug: string;
-  leader: string;
+  /** Omit for a song everyone leads together. */
+  leader?: string;
   tentative?: boolean;
   /** Players for this song, by instrument; merged over the program's `band`. */
   band?: Band;
