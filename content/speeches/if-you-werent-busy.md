@@ -11,6 +11,8 @@ This is a space to acknowledge, and perhaps grieve, the questlines we don't have
 
 Perhaps because we showed up and assumed whatever mandate that fell to us. 
 
+(We will sit, quaker style, for 100 seconds. Please, if you feel up for it, call out a thing you'd like to do with your life that you haven't gotten around to cuz you feel like there is a fire to put out)
+
 ## _interlude, 100 seconds of silence._
 
 > **I wish it need not have happened in my time**
