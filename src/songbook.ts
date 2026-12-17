@@ -4,7 +4,7 @@ import type { Section } from './chordpro';
 import { applyDraftNotice } from './draft';
 import { program, scoresBySlug, songsBySlug, type SongProgramItem } from './content';
 import type { Score } from './scores';
-import { creditSpans, escapeHtml, formatBand, formatDate, songBand } from './utils';
+import { commentHtml, creditSpans, escapeHtml, formatBand, formatDate, songBand } from './utils';
 
 applyDraftNotice();
 
@@ -82,7 +82,7 @@ function renderSection(section: Section): string {
     const text = section.lines
       .map((line) => line.segments.map((s) => s.text).join(''))
       .join(' ');
-    return `<p class="song-comment">${escapeHtml(text)}</p>`;
+    return `<p class="song-comment">${commentHtml(text)}</p>`;
   }
 
   const label =

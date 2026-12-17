@@ -172,6 +172,16 @@
   color: var(--text-muted);
 }
 
+/* Chord names inside a comment (intros, interludes) match the chords above the lyrics. */
+.comment-chord {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  font-style: normal;
+  font-weight: 600;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
 .stanza {
   margin: 0 0 1.5rem;
 }
@@ -370,6 +380,7 @@ html {
 
   .stanza-label,
   .song-key,
+  .comment-chord,
   .chord {
     color: #333333 !important;
   }

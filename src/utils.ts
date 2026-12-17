@@ -7,6 +7,22 @@ export function escapeHtml(text: string): string {
     .replaceAll("'", '&#39;');
 }
 
+// A chord name standing on its own: Gm/D, C#m, Edim7, F#9/A#. The last lookahead
+// skips the English article in "A slow strum".
+const CHORD_NAME =
+  /(?<![\w#♯♭])[A-G][#b♯♭]?(?:maj|min|m|dim|aug)?\d*(?:(?:sus|add)\d+)?(?:\/[A-G][#b♯♭]?)?(?![\w#♯♭])(?!(?<=(?<![\w#♯♭])A) [a-z])/g;
+
+/** Escape a chart comment, wrapping its chord names so they can be styled as chords. */
+export function commentHtml(text: string): string {
+  let html = '';
+  let end = 0;
+  for (const match of text.matchAll(CHORD_NAME)) {
+    html += `${escapeHtml(text.slice(end, match.index))}<span class="comment-chord">${escapeHtml(match[0])}</span>`;
+    end = match.index + match[0].length;
+  }
+  return html + escapeHtml(text.slice(end));
+}
+
 const MONTHS = [
   'January',
   'February',
