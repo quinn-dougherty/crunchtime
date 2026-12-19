@@ -47,9 +47,10 @@ function fitSlideText(): void {
     return;
   }
 
+  // Start big (for the TV across the room) and shrink until the slide fits.
   const minPx = 18;
   let sizePx = Math.round(
-    Math.min(Math.max(window.innerWidth * 0.042, 30), 62),
+    Math.max(Math.min(window.innerWidth * 0.07, window.innerHeight * 0.13), 30),
   );
 
   const style = window.getComputedStyle(viewportEl);
